@@ -1,0 +1,48 @@
+{
+  "appName": "IATF 16949 & VDA — Audit Readiness Trainer",
+  "version": "1.0.0",
+  "standardRef": "IATF 16949:2016 | VDA 6.3 (2023) | AIAG-VDA Core Tools",
+  "storageKey": "iatf_vda_audit_trainer_v1",
+  "modules": [
+    {
+      "id": "iatf_sistema",
+      "title": "Gestione Documentale & Sistema IATF 16949",
+      "shortTitle": "Sistema IATF 16949",
+      "clauseBadge": "IATF 6.1 / 8.5.6 / 9.2",
+      "file": "data/iatf_sistema.json",
+      "description": "Piani di emergenza (6.1.2.3), gestione modifiche e controlli temporanei (8.5.6.1 / 8.5.6.1.1), audit interni di processo e prodotto (9.2.2)."
+    },
+    {
+      "id": "vda_6_3",
+      "title": "VDA 6.3 Process Audit & Downgrading",
+      "shortTitle": "VDA 6.3",
+      "clauseBadge": "VDA 6.3 (Ed. 2023)",
+      "file": "data/vda_6_3.json",
+      "description": "Elementi P2-P7, scala di punteggio (10-8-6-4-0), benestare inizio turno, dispositivi Poka-Yoke, domande con asterisco (*) e regole di downgrading A/B/C."
+    },
+    {
+      "id": "aiag_vda_fmea",
+      "title": "AIAG-VDA FMEA, Action Priority & Control Plan",
+      "shortTitle": "FMEA & Control Plan",
+      "clauseBadge": "AIAG-VDA / IATF 8.5.1.1",
+      "file": "data/aiag_vda_fmea.json",
+      "description": "Approccio a 7 passi, tabelle Action Priority (High/Medium/Low), caratteristiche speciali e coerenza PFMEA ↔ Control Plan ↔ Istruzioni Operative."
+    },
+    {
+      "id": "msa_metrologia",
+      "title": "MSA, Tarature & Metrologia Applicata",
+      "shortTitle": "MSA & Metrologia",
+      "clauseBadge": "IATF 7.1.5 / AIAG MSA",
+      "file": "data/msa_metrologia.json",
+      "description": "Indici %GRR e ndc, analisi per attributi (Kappa), riferibilità metrologica e gestione strumenti fuori taratura in sala metrologica e reparto."
+    },
+    {
+      "id": "problem_solving_8d",
+      "title": "8D Problem Solving, 5-Whys & CSR Clienti",
+      "shortTitle": "8D & CSR",
+      "clauseBadge": "IATF 10.2.3 / CSR OEM",
+      "file": "data/problem_solving_8d.json",
+      "description": "Contenimento entro 24h (D3), doppia analisi 5-Whys Occurrence vs Detection (D4), verifica efficacia (D6) e prevenzione trasversale Lesson Learned (D7)."
+    }
+  ]
+}

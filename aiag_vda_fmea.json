@@ -1,0 +1,68 @@
+[
+  {
+    "id": "FMEA-01",
+    "moduleId": "aiag_vda_fmea",
+    "difficulty": "Base",
+    "tag": "AIAG-VDA FMEA — Action Priority (AP)",
+    "clause": "Manuale AIAG-VDA FMEA (1ª Ed.) — Step 5 Risk Analysis",
+    "context": "Riesame PFMEA per una linea di pressofusione alluminio ad alta pressione (HPDC) dopo l'adozione del manuale armonizzato AIAG-VDA.",
+    "text": "Nel manuale AIAG-VDA FMEA, come viene determinata la priorità di intervento (Action Priority — High, Medium, Low) rispetto al vecchio metodo RPN?",
+    "options": [
+      "Moltiplicando S × O × D e confrontando il risultato con una soglia fissa aziendale pari a 100.",
+      "Utilizzando le tabelle logiche AP che danno peso prioritario alla Severità (S), combinandola poi con l'Occorrenza (O) e infine con il Rilevamento (D).",
+      "Considerando esclusivamente l'indice di Rilevamento (D) del Control Plan.",
+      "Calcolando la media aritmetica tra Severità e Occorrenza."
+    ],
+    "correctIndex": 1,
+    "rationaleCorrect": "Il manuale AIAG-VDA elimina la soglia numerica RPN (poiché un S=9, O=2, D=2 dava RPN=36 nascondendo un rischio critico) e introduce le tabelle di Action Priority (H, M, L), valutando gerarchicamente prima la Severità (S), poi l'Occorrenza (O) e infine il Rilevamento (D).",
+    "rationaleDistractors": [
+      "A è errata: il prodotto S × O × D con soglia RPN appartiene alla vecchia 4ª Edizione AIAG e non è ammesso nel metodo AIAG-VDA.",
+      "C è errata: il solo Rilevamento non determina l'AP senza considerare Severità e Occorrenza.",
+      "D è errata: non si effettua alcuna media aritmetica."
+    ]
+  },
+  {
+    "id": "FMEA-02",
+    "moduleId": "aiag_vda_fmea",
+    "difficulty": "Standard",
+    "tag": "IATF 8.5.1.1 — Coerenza PFMEA ↔ Control Plan",
+    "clause": "IATF 16949:2016 — Clausola 8.5.1.1 & Allegato A",
+    "context": "Verifica verticale in reparto fresatura CNC su un supporto motore in alluminio con quota di planarità contrassegnata come Caratteristica Speciale (SC) a disegno cliente.",
+    "text": "Confrontando il disegno cliente, la PFMEA, il Control Plan e l'Istruzione Operativa a bordo macchina, noti che la frequenza di controllo della planarità (SC) è definita '5 pz / turno' nel Control Plan, ma sull'Istruzione Operativa esposta a bordo macchina è riportato '1 pz / inizio turno'. Qual è la non conformità?",
+    "options": [
+      "Nessuna NC se l'operatore dichiara verbalmente di controllarne comunque 5 per turno.",
+      "Mancato allineamento documentale e operativo tra Control Plan (8.5.1.1) e istruzioni di lavoro standardizzate (8.5.1.2), con riduzione arbitraria della frequenza di controllo su una caratteristica speciale.",
+      "NC imputabile esclusivamente all'ufficio progettazione del cliente.",
+      "Solo un refuso grafico privo di impatto sull'audit di processo."
+    ],
+    "correctIndex": 1,
+    "rationaleCorrect": "La clausola 8.5.1.1 e l'Allegato A della IATF 16949 impongono la piena coerenza tra PFMEA, Control Plan e Istruzioni Operative a bordo macchina. Una frequenza inferiore sull'istruzione operativa espone a sottocampionamento su una caratteristica speciale.",
+    "rationaleDistractors": [
+      "A è errata: la prassi verbale non sana l'incongruenza tra documenti controllati esposti in linea.",
+      "C è errata: la gestione di Control Plan e Istruzioni Operative è responsabilità diretta dell'organizzazione.",
+      "D è errata: su una Caratteristica Speciale una frequenza di campionamento inferiore al Control Plan è una deviazione sostanziale."
+    ]
+  },
+  {
+    "id": "FMEA-03",
+    "moduleId": "aiag_vda_fmea",
+    "difficulty": "Avanzato",
+    "tag": "AIAG-VDA FMEA — Gestione Action Priority High",
+    "clause": "Manuale AIAG-VDA FMEA — Step 6 Optimization",
+    "context": "Riesame pre-PPAP di una PFMEA di assemblaggio componente frenante in zama pressofusa: una riga presenta S = 9, O = 2, D = 3, con Action Priority risultante pari a 'High (H)'.",
+    "text": "Il team di ingegneria decide di non definire alcuna azione di ottimizzazione (Step 6) motivando che 'O=2 e D=3 sono valori già molto bassi e il vecchio RPN sarebbe stato solo 54'. Come deve valutare l'auditor questa scelta?",
+    "options": [
+      "Conforme, perché con Occorrenza 2 il rischio è statisticamente trascurabile.",
+      "Conforme, purché il Responsabile Qualità firmi una deroga interna in calce alla FMEA.",
+      "Non conforme al manuale AIAG-VDA: per qualsiasi voce con Action Priority 'High (H)' il team deve obbligatoriamente identificare azioni per migliorare prevenzione/rilevamento oppure giustificare e documentare formalmente perché i controlli attuali sono adeguati.",
+      "Conforme solo se il cliente non ha richiesto esplicitamente l'invio della PFMEA nel pacchetto PPAP."
+    ],
+    "correctIndex": 2,
+    "rationaleCorrect": "Secondo il manuale AIAG-VDA FMEA (Step 6 - Optimization), per ogni voce classificata con Action Priority 'High (H)', l'organizzazione deve obbligatoriamente definire azioni volte a ridurre Occorrenza o migliorare Rilevamento, oppure documentare una giustificazione tecnica formale che dimostri l'adeguatezza dei controlli esistenti. Il riferimento al vecchio RPN non è valido.",
+    "rationaleDistractors": [
+      "A è errata: la tabella AP classifica S=9, O=2, D=3 come 'High' proprio per l'elevata severità dell'effetto sul cliente.",
+      "B è errata: una deroga generica basata sul vecchio RPN non soddisfa il requisito metodologico dello Step 6 AIAG-VDA.",
+      "D è errata: i requisiti del Core Tool si applicano all'intero sistema qualità dell'organizzazione, indipendentemente dal livello di sottomissione PPAP."
+    ]
+  }
+]

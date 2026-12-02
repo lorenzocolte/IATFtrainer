@@ -1,0 +1,68 @@
+[
+  {
+    "id": "VDA-01",
+    "moduleId": "vda_6_3",
+    "difficulty": "Base",
+    "tag": "VDA 6.3 — Scala di Valutazione (10-8-6-4-0)",
+    "clause": "VDA 6.3 (Ed. 2023) — Sistema di Valutazione",
+    "context": "Audit di processo VDA 6.3 sul segmento P6 (Analisi di Processo / Produzione) in un'isola robotizzata di sbavatura e lavorazione meccanica.",
+    "text": "Nella metodologia VDA 6.3 (Ed. 2023), cosa rappresenta esattamente l'assegnazione di un punteggio pari a 6 punti su una singola domanda di audit?",
+    "options": [
+      "Requisiti pienamente soddisfatti senza alcuna deviazione rilevata.",
+      "Requisiti prevalentemente soddisfatti con deviazioni minori che non comportano rischi per il prodotto/processo.",
+      "Requisiti parzialmente soddisfatti con deviazioni significative (necessità di azioni correttive, ma nessun rischio immediato per la conformità del prodotto spedito).",
+      "Requisiti non soddisfatti con rischio immediato di fornitura di prodotto non conforme al cliente."
+    ],
+    "correctIndex": 2,
+    "rationaleCorrect": "Nella scala VDA 6.3: 10 = requisiti pienamente soddisfatti; 8 = requisiti prevalentemente soddisfatti con deviazioni minori; 6 = requisiti parzialmente soddisfatti con deviazioni significative che richiedono azioni correttive; 4 = requisiti non adeguatamente soddisfatti con gravi deviazioni; 0 = requisiti non soddisfatti.",
+    "rationaleDistractors": [
+      "A descrive il punteggio 10.",
+      "B descrive il punteggio 8.",
+      "D descrive il punteggio 0 (o 4 in presenza di gravi carenze sistemiche/rischio diretto)."
+    ]
+  },
+  {
+    "id": "VDA-02",
+    "moduleId": "vda_6_3",
+    "difficulty": "Standard",
+    "tag": "VDA 6.3 P6.4.2 — Controllo Dispositivi Poka-Yoke",
+    "clause": "VDA 6.3 (Ed. 2023) — Elemento P6.4.2",
+    "context": "Linea di assemblaggio e maschiatura automatica post-pressofusione dotata di sensore ottico Poka-Yoke per rilevare la presenza di tutte le filettature.",
+    "text": "Durante la verifica dell'elemento P6.4.2, l'auditor chiede all'operatore di mostrare come viene verificata l'efficacia del sensore Poka-Yoke ad inizio turno. Si scopre che il pezzo master difettoso ('red rabbit') è privo di identificazione e l'ultima registrazione della prova risale a 4 giorni prima. Qual è la valutazione corretta?",
+    "options": [
+      "10 punti, perché il sensore si accende regolarmente al passaggio dei pezzi buoni.",
+      "8 punti, perché manca solo l'etichetta sul master ma il sensore è fisicamente presente.",
+      "4 punti (o 6 punti a seconda del rischio), perché la verifica periodica dei dispositivi anti-errore con master identificati non è garantita e sussiste il rischio di mancato rilevamento.",
+      "Domanda 'n.a.' (non applicabile) perché i sensori ottici sono auto-diagnostici."
+    ],
+    "correctIndex": 2,
+    "rationaleCorrect": "In VDA 6.3 (P6.4.2), i dispositivi Poka-Yoke e di controllo processo devono essere verificati ad intervalli definiti (es. inizio turno/cambio lotto) tramite campioni master difettosi chiaramente identificati e segregati, registrando l'esito. L'assenza di verifica per 4 giorni espone al rischio di mancato scarto.",
+    "rationaleDistractors": [
+      "A è errata: il funzionamento sui pezzi buoni non dimostra che il sensore sia in grado di intercettare e bloccare un pezzo difettoso.",
+      "B è errata: non manca solo un'etichetta, manca l'evidenza stessa dell'esecuzione del test funzionale da 4 giorni.",
+      "D è errata: l'autodiagnosi elettrica non verifica la taratura meccanica/ottica del rilevamento sul difetto reale."
+    ]
+  },
+  {
+    "id": "VDA-03",
+    "moduleId": "vda_6_3",
+    "difficulty": "Avanzato",
+    "tag": "VDA 6.3 — Regole di Downgrading (A → B)",
+    "clause": "VDA 6.3 (Ed. 2023) — Regole di Declassamento",
+    "context": "Audit VDA 6.3 di qualifica fornitore sul processo di trattamenti superficiali (anodizzazione e sigillatura): punteggio complessivo EG = 92,4%.",
+    "text": "Nonostante il punteggio complessivo EG sia pari al 92,4% (soglia fascia A ≥ 90%), quale combinazione di risultati impone obbligatoriamente il declassamento (downgrading) del fornitore da Fascia A a Fascia B secondo VDA 6.3?",
+    "options": [
+      "La presenza di due domande ordinarie (senza asterisco) valutate 8 punti nell'elemento P6.",
+      "La valutazione di 4 punti su una domanda contrassegnata con asterisco (*) oppure il raggiungimento di un punteggio inferiore all'80% in uno degli elementi di processo (es. P6).",
+      "Il mancato raggiungimento del 100% nell'elemento P2 (Project Management).",
+      "La presenza di almeno una domanda valutata 'n.a.' nel sub-elemento P6.3."
+    ],
+    "correctIndex": 1,
+    "rationaleCorrect": "Le regole di downgrading VDA 6.3 stabiliscono che un fornitore con EG ≥ 90% viene declassato a Fascia B ('Conditionally capable') se almeno una domanda con asterisco (*) riceve 4 punti, oppure se uno degli elementi di processo (P2–P7) o sotto-elementi di P6 ottiene un punteggio inferiore all'80%.",
+    "rationaleDistractors": [
+      "A è errata: punteggi pari a 8 su domande senza asterisco non attivano alcun downgrading.",
+      "C è errata: non è richiesto il 100% su P2 per mantenere la Fascia A.",
+      "D è errata: le domande 'n.a.' debitamente motivate vengono escluse dal denominatore senza penalizzazioni."
+    ]
+  }
+]

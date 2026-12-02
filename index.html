@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IATF 16949 &amp; VDA — Audit Readiness Trainer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="audit-header">
+      <div class="header-top-row">
+        <div class="brand-tag">&#9670; IATF 16949 &amp; VDA AUDIT READINESS TRAINER</div>
+        <div class="badges-row">
+          <span class="pill pill-clause" id="badge-standard">IATF 16949:2016 | VDA 6.3 | Core Tools</span>
+          <span class="pill pill-stats" id="badge-storage-stats">Storico: 0 casi completati</span>
+        </div>
+      </div>
+      <h1 id="app-title">Simulatore Operativo Audit Qualit&agrave; Automotive</h1>
+      <p class="subtitle">Allenamento tecnico su casi reali di pressofusione, lavorazioni CNC, metrologia e gestione non conformit&agrave;.</p>
+    </header>
+
+    <!-- MODULE & DIFFICULTY CONFIGURATOR -->
+    <section class="config-panel">
+      <div class="config-grid">
+        <div class="field-group">
+          <label for="select-module">Modulo Normativo / Core Tool</label>
+          <select id="select-module">
+            <option value="all">Tutti i Moduli (Batteria Trasversale — 15 Casi)</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="select-difficulty">Livello Difficolt&agrave;</label>
+          <select id="select-difficulty">
+            <option value="all">Tutti i livelli</option>
+            <option value="Base">Base (Fondamenti)</option>
+            <option value="Standard">Standard (Audit 1&ordf;/2&ordf; Parte)</option>
+            <option value="Avanzato">Avanzato (Lead Auditor 3&ordf; Parte)</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="select-limit">Numero Quesiti</label>
+          <select id="select-limit">
+            <option value="3">3 quesiti (Rapido)</option>
+            <option value="5" selected>5 quesiti (Standard)</option>
+            <option value="10">10 quesiti (Esteso)</option>
+            <option value="15">Tutti i disponibili (max 15)</option>
+          </select>
+        </div>
+      </div>
+      <div class="config-footer">
+        <div class="module-desc" id="module-description">
+          Caricamento libreria casi tecnici in corso...
+        </div>
+        <div class="config-btns">
+          <button type="button" class="btn btn-primary btn-sm" id="btn-new-session">Avvia Nuova Batteria</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-reset-storage">Azzera Storico</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STICKY PROGRESS -->
+    <div class="progress-bar-wrap">
+      <div class="progress-info" id="progress-text">0 / 0 risposte selezionate</div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </div>
+
+    <!-- VALIDATION / FETCH ERROR BANNER -->
+    <div class="banner-alert" id="banner-alert"></div>
+
+    <!-- SCORECARD -->
+    <section class="scorecard" id="scorecard">
+      <div class="scorecard-top">
+        <div>
+          <span class="score-big" id="score-fraction">0 / 0</span>
+          <span class="score-pct" id="score-percent">(0%)</span>
+        </div>
+        <div class="verdict-badge" id="verdict-badge"></div>
+      </div>
+      <p class="scorecard-msg" id="scorecard-msg"></p>
+
+      <div class="iatf72-box">
+        <div class="iatf72-title">Evidenza Addestramento &amp; Competenza — Clausola IATF 16949:2016 § 7.2</div>
+        <div class="iatf72-inputs">
+          <input type="text" id="input-role" placeholder="Ruolo / Qualifica (es. CQA / Internal Auditor IATF)" />
+          <input type="text" id="input-plant" placeholder="Stabilimento / Reparto (es. Pressofusione & CNC)" />
+        </div>
+      </div>
+
+      <div class="scorecard-actions">
+        <button type="button" class="btn btn-secondary" id="btn-retry">Ripeti Questa Batteria</button>
+        <button type="button" class="btn btn-primary" id="btn-export-72">Esporta Verbale IATF 7.2 (.txt)</button>
+      </div>
+    </section>
+
+    <!-- QUESTIONS -->
+    <main id="questions-container"></main>
+
+    <!-- SUBMIT -->
+    <div class="actions-bar" id="submit-bar">
+      <button type="button" class="btn btn-primary btn-block" id="btn-submit">Consegna Audit e Verifica Risposte</button>
+    </div>
+  </div>
+
+  <script src="engine.js"></script>
+</body>
+</html>
