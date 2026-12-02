@@ -1,0 +1,68 @@
+[
+  {
+    "id": "MSA-01",
+    "moduleId": "msa_metrologia",
+    "difficulty": "Base",
+    "tag": "AIAG MSA — Indici %GRR ed ndc",
+    "clause": "AIAG MSA (4ª Ed.) & IATF 7.1.5.1.1",
+    "context": "Sala Metrologica: analisi dei risultati di uno studio Gauge R&R (ANOVA, 10 pezzi × 3 operatori × 3 prove) su un sistema di misura ottico per quote critiche CNC.",
+    "text": "Secondo le linee guida AIAG MSA (4ª Edizione), quali sono le soglie standard di accettabilità per l'indice %GRR (sul TV) e per il numero di categorie distinte (ndc)?",
+    "options": [
+      "%GRR < 30% sempre pienamente accettabile e ndc ≥ 2.",
+      "%GRR < 10% accettabile; tra 10% e 30% condizionalmente accettabile (in base ad importanza applicazione e costi); > 30% inaccettabile; ndc ≥ 5.",
+      "%GRR < 5% sempre obbligatorio e ndc ≥ 10 per qualsiasi quota a disegno.",
+      "%GRR > 50% accettabile purché lo strumento abbia certificato di taratura ACCREDIA."
+    ],
+    "correctIndex": 1,
+    "rationaleCorrect": "Il manuale AIAG MSA 4ª Edizione stabilisce: %GRR < 10% sistema accettabile; 10% ≤ %GRR ≤ 30% accettabile condizionatamente (da giustificare tecnicamente in base a criticità della caratteristica e costo); %GRR > 30% sistema inaccettabile da correggere. Inoltre il numero di categorie distinte deve essere ndc ≥ 5.",
+    "rationaleDistractors": [
+      "A è errata: un %GRR tra 10% e 30% non è automaticamente accettabile senza valutazione tecnica, e ndc < 5 indica risoluzione insufficiente.",
+      "C è errata: le soglie standard AIAG sono 10% / 30% e ndc ≥ 5, non 5% e 10.",
+      "D è errata: la taratura verifica l'accuratezza statica rispetto a un campione, mentre il Gauge R&R valuta ripetibilità e riproducibilità nel processo."
+    ]
+  },
+  {
+    "id": "MSA-02",
+    "moduleId": "msa_metrologia",
+    "difficulty": "Standard",
+    "tag": "IATF 7.1.5.2.1 — Strumento Fuori Taratura",
+    "clause": "IATF 16949:2016 — Clausola 7.1.5.2.1",
+    "context": "Sala Metrologica: durante la taratura periodica semestrale, un tampone filettato impiegato per il collaudo finale di corpi pressofusi lavorati risulta usurato oltre il limite di scarto ('fuori tolleranza').",
+    "text": "Quale sequenza di azioni è obbligatoria ai sensi della clausola 7.1.5.2.1 della IATF 16949:2016 quando uno strumento di misura risulta fuori taratura?",
+    "options": [
+      "Sostituire il tampone con uno nuovo e archiviare il certificato di non conformità del vecchio tampone.",
+      "Segregare lo strumento, valutare la validità delle misure precedenti dall'ultima taratura conforme, rintracciare e riverificare i lotti sospetti e notificare immediatamente il cliente se prodotto potenzialmente non conforme è già stato spedito.",
+      "Inviare il tampone al laboratorio esterno per una nuova taratura senza bloccare i lotti in magazzino.",
+      "Aggiornare la PFMEA riducendo l'indice di Rilevamento e proseguire le spedizioni."
+    ],
+    "correctIndex": 1,
+    "rationaleCorrect": "La clausola 7.1.5.2.1 richiede di valutare l'impatto sulla validità dei risultati di misura precedenti, identificare e riverificare tutti i prodotti misurati con lo strumento fuori taratura dall'ultima verifica valida, segregare i lotti sospetti e notificare il cliente qualora del prodotto sospetto sia già stato spedito.",
+    "rationaleDistractors": [
+      "A è errata: la semplice sostituzione dello strumento lascia scoperti tutti i lotti controllati nel periodo precedente.",
+      "C è errata: i lotti sospetti vanno bloccati e riverificati prima di poter essere spediti.",
+      "D è errata: non affronta né contiene il rischio sul prodotto già fabbricato o spedito."
+    ]
+  },
+  {
+    "id": "MSA-03",
+    "moduleId": "msa_metrologia",
+    "difficulty": "Avanzato",
+    "tag": "AIAG MSA — Analisi per Attributi (Kappa)",
+    "clause": "AIAG MSA (4ª Ed.) — Attribute Measurement System Analysis",
+    "context": "Reparto Finiture Superficiali: controllo visivo al 100% di difetti estetici (bolle, sfogliature) post-cataforesi eseguito da 3 operatori su 50 campioni (30 buoni, 20 scarti).",
+    "text": "Calcolando la tabella di contingenza (Cross-Tabulation) contro il giudizio di riferimento del Metrologo/Esperto, emerge un indice Kappa di Cohen pari a 0,62 tra due operatori e 0,65 rispetto al riferimento. Qual è la conclusione corretta secondo AIAG MSA?",
+    "options": [
+      "Sistema di controllo visivo adeguato perché il Kappa è superiore a 0,50.",
+      "Sistema inadeguato (Kappa < 0,75 indica scarso accordo): occorre migliorare gli standard visivi (campioni limite/boundary samples), l'illuminazione postazione e riaddestrare gli operatori ripetendo poi lo studio.",
+      "Sistema accettabile se si riduce il campione da 50 a 20 pezzi.",
+      "L'indice Kappa non si applica ai controlli visivi ma solo ai calibri passa/non-passa."
+    ],
+    "correctIndex": 1,
+    "rationaleCorrect": "Nel manuale AIAG MSA (Cap. IV - Attribute MSA), un valore di Kappa ≥ 0,75 indica un buon accordo, mentre valori < 0,75 (e ancor più < 0,40) segnalano un sistema di valutazione inaffidabile che richiede definizione chiara dei campioni limite (boundary samples), miglioramento ergonomico/illuminotecnico e riaddestramento.",
+    "rationaleDistractors": [
+      "A è errata: la soglia di riferimento AIAG MSA per un buon accordo è Kappa ≥ 0,75, non 0,50.",
+      "C è errata: ridurre la numerosità del campione peggiora l'affidabilità statistica dello studio.",
+      "D è errata: lo studio per attributi con indice Kappa è lo strumento elettivo proprio per i controlli visivi e soggettivi."
+    ]
+  }
+]

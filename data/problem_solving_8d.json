@@ -1,0 +1,68 @@
+[
+  {
+    "id": "8D-01",
+    "moduleId": "problem_solving_8d",
+    "difficulty": "Base",
+    "tag": "8D & IATF 10.2.3 — Contenimento D3",
+    "clause": "IATF 16949:2016 — Clausola 10.2.3 & Metodologia 8D",
+    "context": "Reclamo cliente Tier 1 per presenza di bave residue su un lotto di carter in zama pressofusa ricevuti nello stabilimento cliente.",
+    "text": "Nella fase D3 (Interim Containment Action — ICA) di un report 8D, quale perimetro di verifica e segregazione deve essere coperto e documentato entro le prime 24 ore?",
+    "options": [
+      "Solo i pezzi attualmente presenti sulla macchina di sbavatura in reparto.",
+      "Tutti i punti della catena logistica: magazzino prodotti finiti interno, materiale in transito, magazzino del cliente, linee di assemblaggio cliente e WIP in stabilimento, con identificazione del primo lotto certificato ('clean point').",
+      "Esclusivamente i lotti prodotti nella settimana precedente il reclamo.",
+      "Solo i pezzi restituibili dal cliente tramite reso formalizzato."
+    ],
+    "correctIndex": 1,
+    "rationaleCorrect": "Un contenimento D3 efficace deve proteggere immediatamente il cliente verificando e segregando tutto il materiale sospetto lungo l'intera supply chain (WIP, magazzino interno, merce in viaggio, stock e linee presso il cliente) e definendo chiaramente l'identificazione del materiale certificato ('clean point').",
+    "rationaleDistractors": [
+      "A è errata: limitarsi alla macchina lascia esposto tutto il materiale già a magazzino, in viaggio o presso il cliente.",
+      "C è errata: il perimetro va definito sulla tracciabilità dei lotti e non su un intervallo temporale arbitrario di una settimana.",
+      "D è errata: il contenimento presso il cliente va attivato subito (tramite selezione in loco o blocco) senza attendere il reso fisico."
+    ]
+  },
+  {
+    "id": "8D-02",
+    "moduleId": "problem_solving_8d",
+    "difficulty": "Standard",
+    "tag": "8D D4 — Doppia Analisi 5-Whys (Occurrence vs Detection)",
+    "clause": "IATF 16949:2016 — Clausola 10.2.3 (Problem Solving)",
+    "context": "Reclamo cliente OEM per foro cieco non filettato su un corpo valvola lavorato su centro di lavoro CNC.",
+    "text": "Durante la revisione della fase D4 (Root Cause Analysis) dell'8D, l'auditor rileva che l'analisi 5-Whys spiega solo perché l'operatore non si è accorto del maschio rotto durante il controllo visivo a fine ciclo. Cosa manca affinché la D4 sia conforme ai requisiti IATF/OEM?",
+    "options": [
+      "Nulla, individuare la mancata intercettazione da parte dell'operatore è sufficiente per chiudere la D4.",
+      "Manca la catena causale di Occorrenza (Occurrence): il 5-Whys deve indagare separatamente sia perché il difetto si è generato nel processo (rottura maschio/assenza monitoraggio sforzo mandrino) sia perché il sistema di controllo non lo ha rilevato (Detection).",
+      "Manca soltanto la firma del Capo Turno in calce al diagramma di Ishikawa.",
+      "Bisogna sostituire i 5-Whys con una sanzione disciplinare all'operatore."
+    ],
+    "correctIndex": 1,
+    "rationaleCorrect": "Nello standard 8D automotive, la D4 richiede sempre due percorsi distinti di Root Cause Analysis (5-Whys): la causa radice di Occorrenza (perché il processo ha generato la non conformità) e la causa radice di Rilevamento/Escape (perché il sistema di controllo non l'ha intercettata prima della spedizione).",
+    "rationaleDistractors": [
+      "A è errata: fermarsi al solo mancato rilevamento lascia attiva la causa che continua a generare il difetto in macchina.",
+      "C è errata: il problema è metodologico, non di semplice firma.",
+      "D è errata: l'errore umano non è mai una causa radice sistemica accettabile in ambito IATF."
+    ]
+  },
+  {
+    "id": "8D-03",
+    "moduleId": "problem_solving_8d",
+    "difficulty": "Avanzato",
+    "tag": "8D D7 & IATF 10.2.3 — Prevenzione e Yokoten",
+    "clause": "IATF 16949:2016 — Clausola 10.2.3 / 10.2.4 (Error-Proofing)",
+    "context": "Chiusura di un reclamo ripetitivo su cricche da ritiro in pressofusione alluminio: le azioni correttive (D5/D6) hanno risolto il problema sullo stampo #04.",
+    "text": "Prima di chiudere formalmente l'8D alla fase D7 (Prevenzione della ricorrenza), quale insieme di evidenze verifica un Lead Auditor o un CQA OEM per accertare che non si tratti di una chiusura puramente formale?",
+    "options": [
+      "La sola fattura di modifica meccanica dello stampo #04.",
+      "L'aggiornamento di PFMEA, Control Plan e Istruzioni Operative dello stampo #04, l'estensione trasversale (read-across / yokoten) a tutti gli stampi e linee simili, l'introduzione di soluzioni Poka-Yoke (10.2.4) ove applicabile e la verifica di efficacia su lotti consecutivi.",
+      "Una mail inviata al cliente in cui si dichiara che l'azione è stata implementata.",
+      "L'archiviazione del report 8D nella cartella dei reclami chiusi dopo 7 giorni dall'apertura."
+    ],
+    "correctIndex": 1,
+    "rationaleCorrect": "La fase D7 (e la clausola 10.2.3/10.2.4) esige l'aggiornamento sistemico dei documenti di ingegneria e controllo (PFMEA, Control Plan, SOP), la diffusione trasversale (read-across/yokoten) su prodotti/processi simili, la valutazione di soluzioni error-proofing (10.2.4) e la conferma oggettiva dell'efficacia nel tempo prima della chiusura.",
+    "rationaleDistractors": [
+      "A è errata: la modifica hardware su un singolo stampo senza aggiornamento documentale e read-across non previene la ricorrenza su altre linee.",
+      "C è errata: una dichiarazione via mail priva di evidenze documentali e verifica di efficacia non soddisfa i requisiti IATF.",
+      "D è errata: la chiusura si basa sull'evidenza di efficacia su lotti reali, non sul trascorrere di 7 giorni."
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "IATF-01",
+    "moduleId": "iatf_sistema",
+    "difficulty": "Base",
+    "tag": "IATF 6.1.2.3 — Piani di Emergenza",
+    "clause": "IATF 16949:2016 — Clausola 6.1.2.3",
+    "context": "Reparto Pressofusione Zama & Alluminio (Tier 2): verifica documentale dei piani di emergenza (Contingency Plans) per la continuità operativa delle forniture verso clienti OEM/Tier 1.",
+    "text": "Secondo la clausola 6.1.2.3 della IATF 16949:2016, quale requisito è obbligatorio affinché i piani di emergenza dello stabilimento siano considerati conformi in audit?",
+    "options": [
+      "Essere redatti solo per le linee con OEE inferiore all'80% e riesaminati esclusivamente in caso di sinistro reale.",
+      "Includere la notifica al cliente, coprire interruzioni critiche (forniture, manodopera, attrezzature chiave, infrastrutture, cyber-attacchi) ed essere testati periodicamente per verificarne l'efficacia.",
+      "Limitarsi a una polizza assicurativa contro i danni indiretti e all'elenco telefonico dei fornitori di ricambi.",
+      "Essere conservati in forma riservata dalla sola Direzione Generale senza condivisione con i responsabili di reparto."
+    ],
+    "correctIndex": 1,
+    "rationaleCorrect": "La clausola 6.1.2.3 richiede piani di emergenza specifici per tutti i processi di fabbricazione e infrastrutture critiche (inclusi cyber-attacchi), la procedura di notifica al cliente/parti interessate, la convalida del prodotto al riavvio e test periodici documentati (simulazioni) dell'efficacia dei piani.",
+    "rationaleDistractors": [
+      "A è errata: i piani di emergenza si applicano a tutti i processi che possono impattare i requisiti del cliente, non solo alle linee con OEE basso, e vanno testati preventivamente.",
+      "C è errata: una polizza assicurativa non garantisce la continuità delle consegne né la protezione del cliente.",
+      "D è errata: i piani devono essere noti, accessibili e testati con il personale operativo coinvolto nella gestione dell'emergenza."
+    ]
+  },
+  {
+    "id": "IATF-02",
+    "moduleId": "iatf_sistema",
+    "difficulty": "Standard",
+    "tag": "IATF 8.5.6.1.1 — Controlli Temporanei",
+    "clause": "IATF 16949:2016 — Clausola 8.5.6.1.1",
+    "context": "Isola Lavorazioni Meccaniche CNC (Tier 2): fermo imprevisto della macchina di misura a coordinate (CMM) durante il turno notturno su un lotto di corpi valvola in alluminio.",
+    "text": "Durante l'audit in reparto CNC rilevi l'uso di un tampone passa/non-passa e di un micrometro digitale al posto della CMM prevista a Control Plan. Quale evidenza documentale è obbligatoria per evitare una Non Conformità?",
+    "options": [
+      "Una mail del Capo Turno che autorizza l'operatore a usare i calibri manuali fino alla riparazione della CMM.",
+      "L'inserimento del metodo alternativo in un elenco approvato basato sull'analisi del rischio, con istruzione operativa dedicata, verifica periodica, tracciabilità dei lotti e durata/quantità massima definita.",
+      "La sola etichetta di taratura valida sugli strumenti manuali accompagnata da un foglio di registrazione misure.",
+      "L'emissione immediata di una nuova revisione definitiva del Control Plan di serie prima di proseguire la produzione."
+    ],
+    "correctIndex": 1,
+    "rationaleCorrect": "La clausola 8.5.6.1.1 impone che i metodi di controllo alternativi siano inseriti in una lista approvata basata sull'analisi del rischio (e approvata dal cliente se richiesto), corredati da istruzioni di lavoro, verifica giornaliera, rintracciabilità completa di tutti i lotti controllati e una scadenza temporale o quantitativa definita.",
+    "rationaleDistractors": [
+      "A è errata: un'autorizzazione informale del Capo Turno priva di analisi del rischio, istruzione dedicata e scadenza costituisce una NC.",
+      "C è errata: la taratura degli strumenti è un prerequisito, ma non sostituisce l'approvazione preventiva del metodo alternativo e la tracciabilità dei lotti.",
+      "D è errata: trattandosi di un controllo temporaneo di emergenza, non si altera il Control Plan definitivo di serie ma si applica il flusso controllato dei metodi alternativi con data di rientro."
+    ]
+  },
+  {
+    "id": "IATF-03",
+    "moduleId": "iatf_sistema",
+    "difficulty": "Avanzato",
+    "tag": "IATF 9.2.2.3 — Audit Processo di Fabbricazione",
+    "clause": "IATF 16949:2016 — Clausola 9.2.2.3 & IATF Rules",
+    "context": "Audit di 3ª Parte su stabilimento articolato su 3 turni (mattino, pomeriggio, notte) con reparti Pressofusione, CNC e Trattamenti Superficiali.",
+    "text": "Esaminando il programma triennale degli audit interni di processo di fabbricazione (9.2.2.3), l'Auditor di 3ª parte nota che i processi di pressofusione e CNC sono stati verificati regolarmente solo sul 1° e 2° turno, mentre il 3° turno notturno non è stato coperto nell'ultimo ciclo. Qual è la corretta classificazione?",
+    "options": [
+      "Nessuna Non Conformità, poiché l'auditor interno lavora su turno giornaliero e il processo tecnologico è identico su tutti i turni.",
+      "Osservazione migliorativa, purché gli indicatori di scarto del 3° turno siano allineati a quelli del 1° turno.",
+      "Non Conformità (almeno Minore, o Maggiore se sistemica), poiché la clausola 9.2.2.3 impone che gli audit di processo coprano tutti i turni in cui il processo si svolge.",
+      "Non Conformità solo se nel 3° turno si sono verificati reclami ufficiali da parte di clienti OEM."
+    ],
+    "correctIndex": 2,
+    "rationaleCorrect": "La clausola 9.2.2.3 della IATF 16949:2016 stabilisce esplicitamente che l'organizzazione deve sottoporre ad audit tutti i processi di fabbricazione su un ciclo triennale e coprire tutti i turni in cui tali processi operano, includendo il campionamento del passaggio di consegne tra turni.",
+    "rationaleDistractors": [
+      "A è errata: l'orario di lavoro dell'auditor interno non giustifica l'esclusione sistematica del turno notturno dalla pianificazione.",
+      "B è errata: la parità degli scarti non esonera dal requisito normativo esplicito di verifica su tutti i turni.",
+      "D è errata: la non conformità sussiste per mancato rispetto del requisito di pianificazione e copertura degli audit, indipendentemente dalla presenza di reclami."
+    ]
+  }
+]
